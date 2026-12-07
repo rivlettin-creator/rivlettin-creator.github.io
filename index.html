@@ -15,20 +15,24 @@
 :root{
   --bg:#ffffff; --ink:#1b1033; --muted:#5b5473; --accent:#6b1ff5; --accent-soft:#f0eaff; --line:#e0d8f3; --teal:#2b9c98; --coral:#ff4b4b;
   --font:"Montserrat","Segoe UI",Arial,sans-serif;
+  --pat:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22320%22 height=%22320%22 viewBox=%220 0 320 320%22 fill=%22none%22 stroke=%22%236b1ff5%22 stroke-opacity=%220.13%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cg transform=%22translate%2828 24%29%22%3E%3Cpath d=%22M0 14L26 2l26 12-26 12z%22/%3E%3Cpath d=%22M10 20v14q16 10 32 0V20%22/%3E%3Cpath d=%22M52 14v16%22/%3E%3C/g%3E%3Cg transform=%22translate%28206 34%29%22%3E%3Cpath d=%22M0 8q19-9 38 0v30q-19-9-38 0z%22/%3E%3Cpath d=%22M19 8v30%22/%3E%3C/g%3E%3Cg transform=%22translate%28120 132%29%22%3E%3Ccircle cx=%2219%22 cy=%2219%22 r=%2215%22/%3E%3Cpath d=%22M12 37h14M14 43h10%22/%3E%3C/g%3E%3Cg transform=%22translate%28246 168%29 rotate%288%29%22%3E%3Cpath d=%22M0 36l4-14L28-2l10 10L14 32z%22/%3E%3Cpath d=%22M24 2l10 10%22/%3E%3C/g%3E%3Cg transform=%22translate%2834 212%29%22%3E%3Ccircle cx=%2219%22 cy=%2219%22 r=%2218%22/%3E%3Cpath d=%22M14 10l16 9-16 9z%22/%3E%3C/g%3E%3Cg transform=%22translate%28168 246%29%22%3E%3Cpath d=%22M0 0v30l8-8 7 15 7-3-7-15h11z%22/%3E%3C/g%3E%3Cg transform=%22translate%28256 282%29%22%3E%3Cpath d=%22M12 0L0 14l12 14M30 0l12 14-12 14%22/%3E%3C/g%3E%3Cg transform=%22translate%2892 52%29%22%3E%3Cpath d=%22M0-9l3 7 7 3-7 3-3 7-3-7-7-3 7-3z%22/%3E%3C/g%3E%3Cg transform=%22translate%28290 100%29%22%3E%3Cpath d=%22M0-9l3 7 7 3-7 3-3 7-3-7-7-3 7-3z%22/%3E%3C/g%3E%3Cg transform=%22translate%2830 150%29%22%3E%3Cpath d=%22M0 6h12M6 0v12%22/%3E%3C/g%3E%3Cg transform=%22translate%28188 176%29%22%3E%3Ccircle cx=%224%22 cy=%224%22 r=%223%22/%3E%3C/g%3E%3Cg transform=%22translate%28112 236%29%22%3E%3Cpath d=%22M0 6h12M6 0v12%22/%3E%3C/g%3E%3Cg transform=%22translate%28300 230%29%22%3E%3Ccircle cx=%224%22 cy=%224%22 r=%223%22/%3E%3C/g%3E%3Cg transform=%22translate%28150 20%29%22%3E%3Ccircle cx=%224%22 cy=%224%22 r=%223%22/%3E%3C/g%3E%3C/svg%3E");
 }
 @media (prefers-color-scheme:dark){
-  :root{ --bg:#150f29; --ink:#f1edfb; --muted:#b4acd0; --accent:#8450ff; --accent-soft:#241b45; --line:#352b59; }
+  :root{ --bg:#150f29; --ink:#f1edfb; --muted:#b4acd0; --accent:#8450ff; --accent-soft:#241b45; --line:#352b59; --pat:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22320%22 height=%22320%22 viewBox=%220 0 320 320%22 fill=%22none%22 stroke=%22%23b9a2ff%22 stroke-opacity=%220.14%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cg transform=%22translate%2828 24%29%22%3E%3Cpath d=%22M0 14L26 2l26 12-26 12z%22/%3E%3Cpath d=%22M10 20v14q16 10 32 0V20%22/%3E%3Cpath d=%22M52 14v16%22/%3E%3C/g%3E%3Cg transform=%22translate%28206 34%29%22%3E%3Cpath d=%22M0 8q19-9 38 0v30q-19-9-38 0z%22/%3E%3Cpath d=%22M19 8v30%22/%3E%3C/g%3E%3Cg transform=%22translate%28120 132%29%22%3E%3Ccircle cx=%2219%22 cy=%2219%22 r=%2215%22/%3E%3Cpath d=%22M12 37h14M14 43h10%22/%3E%3C/g%3E%3Cg transform=%22translate%28246 168%29 rotate%288%29%22%3E%3Cpath d=%22M0 36l4-14L28-2l10 10L14 32z%22/%3E%3Cpath d=%22M24 2l10 10%22/%3E%3C/g%3E%3Cg transform=%22translate%2834 212%29%22%3E%3Ccircle cx=%2219%22 cy=%2219%22 r=%2218%22/%3E%3Cpath d=%22M14 10l16 9-16 9z%22/%3E%3C/g%3E%3Cg transform=%22translate%28168 246%29%22%3E%3Cpath d=%22M0 0v30l8-8 7 15 7-3-7-15h11z%22/%3E%3C/g%3E%3Cg transform=%22translate%28256 282%29%22%3E%3Cpath d=%22M12 0L0 14l12 14M30 0l12 14-12 14%22/%3E%3C/g%3E%3Cg transform=%22translate%2892 52%29%22%3E%3Cpath d=%22M0-9l3 7 7 3-7 3-3 7-3-7-7-3 7-3z%22/%3E%3C/g%3E%3Cg transform=%22translate%28290 100%29%22%3E%3Cpath d=%22M0-9l3 7 7 3-7 3-3 7-3-7-7-3 7-3z%22/%3E%3C/g%3E%3Cg transform=%22translate%2830 150%29%22%3E%3Cpath d=%22M0 6h12M6 0v12%22/%3E%3C/g%3E%3Cg transform=%22translate%28188 176%29%22%3E%3Ccircle cx=%224%22 cy=%224%22 r=%223%22/%3E%3C/g%3E%3Cg transform=%22translate%28112 236%29%22%3E%3Cpath d=%22M0 6h12M6 0v12%22/%3E%3C/g%3E%3Cg transform=%22translate%28300 230%29%22%3E%3Ccircle cx=%224%22 cy=%224%22 r=%223%22/%3E%3C/g%3E%3Cg transform=%22translate%28150 20%29%22%3E%3Ccircle cx=%224%22 cy=%224%22 r=%223%22/%3E%3C/g%3E%3C/svg%3E"); }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.6}
+body{margin:0;background-color:var(--bg);background-image:var(--pat);background-size:320px 320px;color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.6}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:20px;padding-bottom:20px}
 .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.05rem;text-decoration:none}
 .ava{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.cert{display:flex;align-items:center;gap:18px;margin-top:28px;text-decoration:none;font-weight:600}
+.cert img{width:110px;height:auto;border:1px solid var(--line);border-radius:10px}
+.cert small{font-weight:400;color:var(--muted)}
 .photo{display:block;width:min(260px,70%);aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0 0 24px}
 .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;text-decoration:none;padding:14px 26px;border-radius:999px;border:0;font:inherit;font-weight:600;cursor:pointer}
 .btn:hover{filter:brightness(.94)}
@@ -136,7 +140,7 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:.9rem}
 
 <section id="process">
   <div class="wrap">
-    <h2>Как работаю</h2>
+    <h2>Как мы работаем</h2>
     <ol class="steps">
       <li><b>Знакомство</b><span>Вы рассказываете про аудиторию, цель курса и присылаете материалы.</span></li>
       <li><b>Сценарий</b><span>Я готовлю структуру и тексты, мы согласовываем их до сборки.</span></li>
@@ -153,6 +157,7 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:.9rem}
       <p>Я Дарья, разработчик электронных курсов. Окончила Академию iSpring по программе «Разработчик электронных курсов»: 89 академических часов и 17 практических заданий (июнь — сентябрь 2026). Делаю курсы, в которых сложное объясняется просто и без скуки.</p>
       <p>До этого учила SMM в Skillbox и 6 лет вела собственный бренд на Wildberries: сама делала карточки товаров и визуалы. Оттуда у меня привычка подавать информацию коротко и наглядно.</p>
       <p>Работаю удалённо и по задачам. Сроки и этапы согласуем сразу.</p>
+      <a class="cert" href="certificate.webp" target="_blank" rel="noopener"><img src="certificate.webp" alt="Сертификат Академии iSpring «Разработчик электронных курсов»" width="1000" height="1415" loading="lazy"><span>Сертификат Академии iSpring<br><small>Открыть полностью</small></span></a>
     </div>
     <div>
       <img class="photo" src="photo.webp" alt="Дарья Кузнецова" width="260" height="260" loading="lazy">
