@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дарья Кузнецова — разработчик электронных курсов (тест первого экрана)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#1b1033;--muted:#5b5473;--accent:#6b1ff5;--teal:#2b9c98;--coral:#ff4b4b;--soft:#f0eaff;--font:"Montserrat","Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.5}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:12px}
+.brand{font-weight:800;text-decoration:none}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;text-decoration:none;padding:14px 26px;border-radius:999px}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid #e0d8f3}
+.intro{padding-top:36px;padding-bottom:28px}
+h1{font-size:clamp(2.1rem,5.6vw,4.6rem);line-height:1.04;font-weight:800;letter-spacing:-.03em;margin:0 0 18px;max-width:14em}
+.lead{color:var(--muted);font-size:clamp(1rem,1.6vw,1.2rem);margin:0 0 26px;max-width:36em}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stage{position:relative;overflow:hidden;border-radius:28px;background:#e9e6ef;margin-bottom:56px}
+.frame{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;transform:translate(0,0) scale(var(--s,.6));transition:transform 1.7s cubic-bezier(.65,0,.25,1)}
+.stage.ended .frame{transform:translate(var(--tx),var(--ty)) scale(var(--sc))}
+.frame video,.frame .endimg{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;display:block}
+.endimg{opacity:0}
+.stage.ended .endimg{opacity:1}
+.screen{position:absolute;left:0;top:0;width:1280px;height:800px;transform-origin:0 0;transform:matrix3d(0.61091399,-0.00096209491,0,-1.8084491e-06,0.10318945,0.59274605,0,0.00010149634,0,0,1,0,524,101,0,1);background:#fff;overflow:hidden;opacity:0;transition:opacity .9s ease .5s;font-family:var(--font)}
+.stage.ended .screen{opacity:1}
+.bar{height:56px;background:#f4f1fb;display:flex;align-items:center;gap:10px;padding:0 22px}
+.bar i{width:14px;height:14px;border-radius:50%;background:#d9d0f0}
+.bar b{margin-left:18px;background:#fff;border-radius:999px;padding:6px 22px;font-size:20px;color:#5b5473;font-weight:500}
+.sc{padding:44px 56px}
+.sc h2{margin:0;font-size:68px;line-height:1.05;letter-spacing:-.02em;font-weight:800;color:var(--ink)}
+.sc p{margin:10px 0 34px;font-size:28px;color:var(--muted)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.tile{display:block;text-decoration:none;border-radius:24px;padding:26px;min-height:250px;color:#fff;position:relative}
+.tile small{display:block;font-size:22px;opacity:.9;font-weight:600}
+.tile strong{display:block;font-size:34px;line-height:1.15;margin-top:10px;font-weight:800}
+.t1{background:var(--accent)}.t2{background:var(--teal)}.t3{background:var(--coral)}
+.go{display:inline-block;margin-top:34px;background:var(--ink);color:#fff;font-size:30px;font-weight:600;text-decoration:none;padding:20px 40px;border-radius:999px}
+.replay{position:absolute;right:14px;top:14px;z-index:3;border:0;border-radius:999px;background:rgba(255,255,255,.9);color:var(--ink);font:600 14px var(--font);padding:9px 16px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .4s}
+.stage.ended .replay{opacity:1;pointer-events:auto}
+@media (prefers-reduced-motion:reduce){.frame,.screen{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="#">Дарья Кузнецова</a><a class="btn" href="https://t.me/daria_kuznetsova2018">Обсудить проект</a></div></header>
+<main>
+<div class="wrap intro">
+  <h1>Электронные курсы, которые работают</h1>
+  <p class="lead">Превращаю сухую информацию в понятное и увлекательное обучение. Сценарии, тесты и интерактивы в iSpring.</p>
+  <div class="cta"><a class="btn" href="https://t.me/daria_kuznetsova2018">Обсудить задачу</a><a class="btn ghost" href="onboarding/">Посмотреть демо курса</a></div>
+</div>
+<div class="wrap">
+  <div class="stage" id="stage">
+    <div class="frame" id="frame">
+      <video id="v" muted playsinline preload="auto" poster="poster.jpg" aria-hidden="true">
+        <source src="hero-sm.mp4" type="video/mp4" media="(max-width:700px)">
+        <source src="hero.mp4" type="video/mp4">
+      </video>
+      <img class="endimg" src="end.jpg" alt="Дарья за ноутбуком">
+      <div class="screen">
+        <div class="bar"><i></i><i></i><i></i><b>rivlettin-creator.github.io</b></div>
+        <div class="sc">
+          <h2>Мои работы</h2>
+          <p>Курсы, тесты и интерактивы в iSpring</p>
+          <div class="tiles">
+            <a class="tile t1" href="onboarding/"><small>Демо · 17 слайдов</small><strong>Фрагмент реального курса</strong></a>
+            <div class="tile t2"><small>Скоро</small><strong>Онбординг «Новая линия»</strong></div>
+            <div class="tile t3"><small>Скоро</small><strong>Тесты и ветвления</strong></div>
+          </div>
+          <a class="go" href="onboarding/">Пройти демо →</a>
+        </div>
+      </div>
+    </div>
+    <button class="replay" id="replay" type="button">Повторить</button>
+  </div>
+</div>
+</main>
+<script>
+(function(){
+  var stage=document.getElementById('stage'),frame=document.getElementById('frame'),v=document.getElementById('v'),btn=document.getElementById('replay');
+  var CX=920,CY=316,SW=780;
+  function layout(){
+    var w=stage.clientWidth,s=w/1920,S=0.8*w/SW;
+    stage.style.height=(1080*s)+'px';
+    frame.style.setProperty('--s',s);
+    frame.style.setProperty('--sc',S);
+    frame.style.setProperty('--tx',(w/2-CX*S)+'px');
+    frame.style.setProperty('--ty',(1080*s/2-CY*S)+'px');
+  }
+  function end(){stage.classList.add('ended')}
+  layout();window.addEventListener('resize',layout);
+  var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(reduce){end();v.style.display='none';return}
+  v.addEventListener('ended',end);
+  v.addEventListener('error',end);
+  var p=v.play();
+  if(p&&p.catch)p.catch(end);
+  setTimeout(function(){if(v.paused&&!stage.classList.contains('ended'))end()},2500);
+  btn.addEventListener('click',function(){
+    stage.classList.remove('ended');
+    v.currentTime=0;
+    var q=v.play();if(q&&q.catch)q.catch(end);
+  });
+})();
+</script>
+</body>
+</html>
