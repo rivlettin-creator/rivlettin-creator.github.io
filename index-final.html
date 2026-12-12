@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дарья Кузнецова — методолог и разработчик электронных образовательных курсов</title>
+<meta name="description" content="Дарья Кузнецова — методолог и разработчик электронных образовательных курсов. Сценарии, тесты, интерактивы и разработка курсов в iSpring.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23141414'/%3E%3Cpath d='M25 70 48 25h10L35 70z' fill='%23e8ff3a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#151515;--muted:#686861;--accent:#e8ff3a;--paper:#f7f6f1;
+  --line:#deded6;--soft:#efeee8;--dark:#171817;
+  --font:"Onest","Segoe UI",Arial,sans-serif;
+  --serif:"Playfair Display",Georgia,serif;
+  --max:1220px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{margin:0;color:var(--ink);background:#fff;font:400 16px/1.65 var(--font);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.w{width:min(var(--max),calc(100% - 56px));margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.04;letter-spacing:-.035em;margin:0}
+h2{font-size:clamp(2.35rem,4.4vw,4.1rem);margin-bottom:38px}
+p{margin-top:0}
+.sec{padding:clamp(68px,8vw,112px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 24px;background:var(--accent);color:var(--ink);font:600 .94rem var(--font);text-decoration:none;border:1px solid var(--accent);border-radius:2px;transition:background .2s,border-color .2s,transform .2s}
+.btn:hover{background:#d9ef2d;border-color:#d9ef2d;transform:translateY(-2px)}
+.btn.g{background:transparent;border-color:#aaa99f;color:var(--ink)}
+.btn.g:hover{background:var(--paper);border-color:var(--ink)}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(21,21,21,.09)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:22px;min-height:76px}
+.brand{font-weight:800;text-decoration:none;line-height:1.15;letter-spacing:-.025em}
+.brand small{display:block;margin-top:5px;font-weight:400;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+nav{display:flex;gap:clamp(14px,2.1vw,30px)}
+nav a{text-decoration:none;font-size:.83rem;color:#55564f;transition:color .2s}
+nav a:hover{color:var(--ink)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+/* Hero */
+.hero{padding:clamp(38px,5vw,68px) 0 30px}
+.hero-top{display:grid;grid-template-columns:1fr minmax(260px,.7fr);align-items:end;gap:38px;margin-bottom:30px}\n.hero-intro{min-height:90px}\n.hero-intro>div:first-child{align-self:start}
+.eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 18px;font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#68685f}
+.eyebrow:after{content:"";width:48px;height:1px;background:var(--accent)}
+h1{font-size:clamp(2.7rem,6.1vw,5.7rem);max-width:12em}
+.lead{max-width:33em;margin:0 0 22px;color:var(--muted);font-size:clamp(1rem,1.35vw,1.15rem);line-height:1.6}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.media{position:relative;margin:0;container-type:inline-size}
+.stage{position:relative;aspect-ratio:16/9;overflow:hidden;background:#d9d8d2;border-radius:3px}
+.stage video,.endimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.endimg{opacity:0;transition:opacity .8s}
+.media.ended .endimg{opacity:1}
+.media.ended .stage video{opacity:0}
+.works{position:absolute;inset:0;overflow:hidden;background:#fff;opacity:0;pointer-events:none;transition:opacity .8s}
+.works iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.media.ended .works{opacity:1;pointer-events:auto}
+.mw{display:none}
+.mbar{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:13px 2px 0;font-size:.82rem;color:var(--muted)}
+.mbar a,.mbar button{color:var(--ink);font:600 .82rem var(--font);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.mbar span a,.mbar span button{margin-left:18px}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;padding:44px 0 8px}
+.trust div{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding-top:16px;border-top:1px solid var(--line)}
+.trust b{font:700 clamp(2rem,3.8vw,3rem)/1 var(--serif);letter-spacing:-.04em}
+.trust span{max-width:19em;color:var(--muted);font-size:.87rem;line-height:1.45}
+
+/* Services */
+.section-kicker{display:block;margin-bottom:14px;color:#77776f;font-size:.7rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.svc{display:grid;grid-template-columns:minmax(230px,.8fr) 1.2fr;gap:40px;padding:25px 0;border-top:1px solid var(--line)}
+.svc:last-child{border-bottom:1px solid var(--line)}
+.svc h3{font-size:clamp(1.45rem,2.4vw,2rem);transition:color .2s}
+.svc p{max-width:42em;margin:0;color:var(--muted)}
+.svc:hover h3{color:#777d1d}
+
+/* Work */
+.dark{background:var(--dark);color:#fff}
+.dark h2{color:#fff}
+.dark .section-kicker{color:#c3c3b9}
+.dark .sub{max-width:42em;margin:-18px 0 34px;color:#c5c5bb}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{position:relative;display:flex;min-height:210px;flex-direction:column;justify-content:space-between;padding:24px;text-decoration:none;color:#fff;background:#343632;border:1px solid rgba(255,255,255,.14);transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.card small{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;opacity:.78}
+.card strong{max-width:13em;font:700 clamp(1.35rem,2vw,1.8rem)/1.12 var(--serif)}
+.card.t1{background:var(--accent);color:var(--ink)}
+.card.t2{background:#343632}
+.card.t3{background:#e8e7e0;color:var(--ink)}
+.bf{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:44px}
+.was,.now{padding:28px;min-height:300px}
+.was{background:#242623;color:#c2c2b9;font-size:.86rem;line-height:1.65}
+.was b,.now b{display:block;margin-bottom:18px;font:600 .72rem var(--font);letter-spacing:.14em;text-transform:uppercase}
+.was b{color:var(--accent)}
+.now{background:#f4f3ed;color:var(--ink)}
+.now h3{font:700 clamp(1.35rem,2vw,1.75rem)/1.2 var(--serif);margin-bottom:18px}
+.now button{display:block;width:100%;text-align:left;margin:0 0 9px;padding:12px 14px;border:1px solid #d5d4cb;background:#fff;font:500 .92rem var(--font);cursor:pointer;transition:border-color .2s,background .2s}
+.now button:hover{border-color:var(--ink)}
+.now button.ok{background:#eff5c8;border-color:#7c861d}
+.now button.no{background:#f2e8e5;border-color:#a64b3c}
+.fb{min-height:48px;margin:8px 0 0;font-size:.9rem;font-weight:600;color:#276b3a}
+.note{margin:14px 0 0;color:#bdbdb4;font-size:.78rem}
+
+/* Process / about */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative;margin:0;padding:0}
+.steps:before{content:"";position:absolute;left:0;top:26px;height:1px;width:0;background:var(--accent);transition:width 1.4s ease}
+.steps.in:before{width:100%}
+.steps li{list-style:none;padding-top:58px;position:relative}
+.steps li:before{content:attr(data-n);position:absolute;top:0;left:0;font:700 2rem/1 var(--serif);color:var(--ink);background:#fff;padding-right:12px}
+.steps b{display:block;margin-bottom:8px;font:700 1.25rem/1.2 var(--serif)}
+.steps span{color:var(--muted);font-size:.88rem}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(36px,6vw,76px);align-items:start}
+.about p{max-width:43em;margin:0 0 16px}
+.ph{width:min(300px,72%);aspect-ratio:1;object-fit:cover;display:block;margin:0 0 24px;border-radius:50%;}
+.edu{max-width:520px;background:#fff;border:1px solid var(--line);padding:20px;display:flex;gap:18px;align-items:center}
+.edu img{width:88px;border:1px solid var(--line)}
+.edu p{margin:0 0 6px;font-size:.88rem}
+.edu a{font-size:.84rem;text-underline-offset:3px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:22px}
+.tags span{border:1px solid #d4d2c8;border-radius:2px;padding:6px 11px;font-size:.78rem;color:#55564f}
+.fmt{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}
+.fmt>div{padding:clamp(26px,4vw,42px)}
+.fmt .a{background:var(--paper)}
+.fmt .b{background:var(--dark);color:#fff}
+.fmt h3{font-size:clamp(1.6rem,2.5vw,2.1rem);margin-bottom:18px}
+.fmt ul{margin:0;padding-left:20px;color:var(--muted)}
+.fmt li{margin:7px 0}
+.fmt .b p{max-width:28em;margin:0 0 24px;color:#d0d0c8}
+.fmt .b .btn{background:var(--accent);color:var(--ink)}
+details{border-bottom:1px solid var(--line);padding:19px 0}
+summary{cursor:pointer;list-style:none;font:700 1.15rem var(--serif)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;font:400 1.3rem var(--font)}
+details[open] summary:after{content:"−"}
+details p{max-width:46em;margin:12px 0 0;color:var(--muted)}
+.end{background:var(--accent);color:var(--ink);padding:clamp(66px,8vw,104px) 0}
+.end .w{display:grid;grid-template-columns:1fr auto;align-items:end;gap:28px}
+.end h2{max-width:10em;margin:0 0 12px;color:var(--ink)}
+.end p{max-width:33em;margin:0;color:#34352b}
+.end .btn{background:var(--ink);color:#fff;border-color:var(--ink);white-space:nowrap}
+footer{padding:26px 0;color:var(--muted);font-size:.8rem;border-top:1px solid var(--line)}
+@media(max-width:900px){
+  nav{display:none}
+  .hero-top{grid-template-columns:1fr;gap:18px}
+  .trust{grid-template-columns:repeat(2,1fr)}
+  .svc{grid-template-columns:1fr;gap:8px}
+  .cards{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr;row-gap:30px}
+  .steps:before{display:none}
+  .about{grid-template-columns:1fr 1fr;gap:30px}
+}
+@media(max-width:700px){
+  body{font-size:15px}
+  .w{width:min(100% - 36px,var(--max))}
+  header .w{min-height:64px}
+  header .btn{min-height:40px;padding:9px 13px;font-size:.78rem}
+  .brand{font-size:.9rem}
+  .brand small{font-size:.62rem}
+  .hero{padding-top:34px}
+  h1{font-size:clamp(2.55rem,12vw,4rem)}
+  .stage{aspect-ratio:4/5}
+  .works{position:static;opacity:1;pointer-events:auto;margin-top:14px;padding:20px;border:1px solid var(--line)}
+  .works iframe,.mbar{display:none}
+  .mw{display:block}
+  .mw h3{font-size:2rem}
+  .mw p{margin:5px 0 16px;color:var(--muted)}
+  .mw .tile{margin-bottom:10px;min-height:112px}
+  .trust{gap:16px;padding-top:32px}
+  .trust span{font-size:.8rem}
+  .cards,.bf,.about,.fmt{grid-template-columns:1fr}
+  .card{min-height:155px}
+  .was,.now{min-height:0;padding:22px}
+  .steps{grid-template-columns:1fr;gap:22px}
+  .steps li{padding-top:0;padding-left:58px;min-height:48px}
+  .steps li:before{font-size:1.7rem}
+  .about{gap:28px}
+  .ph{width:min(240px,65%)}
+  .end .w{grid-template-columns:1fr;align-items:start}
+  .end h2{font-size:2.7rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  .steps:before{width:100%;transition:none}
+  *,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <a class="brand" href="#top">Дарья Кузнецова<small>разработчик электронных курсов</small></a>
+  <nav><a href="#works">Работы</a><a href="#services">Услуги</a><a href="#process">Как работаю</a><a href="#about">Обо мне</a><a href="#faq">Вопросы</a></nav>
+  <a class="btn" href="https://t.me/daria_kuznetsova2018">Обсудить проект</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="w">
+  <div class="hero-top hero-intro">
+    <div><p class="eyebrow">E-learning / iSpring</p></div>
+    <div>
+      <p class="lead">Проектирую структуру обучения, пишу сценарии, создаю тесты и интерактивы — от идеи до готового курса.</p>
+      <div class="cta"><a class="btn" href="https://t.me/daria_kuznetsova2018">Обсудить задачу</a><a class="btn g" href="onboarding/">Посмотреть демо курса</a></div>
+    </div>
+  </div>
+  <div class="media" id="media">
+    <div class="stage">
+      <video id="v" autoplay muted playsinline loop preload="auto" poster="poster.jpg" aria-label="Видео-портрет Дарьи Кузнецовой"><source src="hero.mp4" type="video/mp4"></video>
+      <img class="endimg" src="end.jpg" alt="">
+    </div>
+  </div>
+<div class="trust rv">
+    <div><b>89</b><span>академических часов в Академии iSpring</span></div>
+    <div><b>17</b><span>практических заданий</span></div>
+    <div><b>6 лет</b><span>маркетинг и визуалы на Wildberries</span></div>
+    <div><b>iSpring</b><span>Suite, тесты, диалоговые тренажёры</span></div>
+  </div>
+</div></section>
+
+<section class="sec" id="services"><div class="w">
+  <span class="section-kicker rv">Услуги</span><h2 class="rv">Что я делаю</h2>
+  <div class="svc rv"><h3>Курс под ключ</h3><p>От сценария до публикации: структура, тексты, интерактивы и дизайн.</p></div>
+  <div class="svc rv"><h3>Сценарий и структура</h3><p>Превращаю материалы эксперта в понятную последовательность шагов с практикой.</p></div>
+  <div class="svc rv"><h3>Тесты и проверка знаний</h3><p>Вопросы, обратная связь на ответы, ситуации с выбором и ветвлением.</p></div>
+  <div class="svc rv"><h3>Переработка готового курса</h3><p>Упрощаю, добавляю интерактивность и обновляю оформление.</p></div>
+  <div class="svc rv"><h3>Видеокурсы</h3><p>Сценарий, монтаж и озвучка для обучающих видео.</p></div>
+  <div class="svc rv"><h3>Визуалы и графика</h3><p>Иллюстрации, схемы и слайды под ваш стиль. Нужное рисую сама.</p></div>
+</div></section>
+
+<section class="sec dark" id="works"><div class="w">
+  <span class="section-kicker rv">Портфолио</span><h2 class="rv">Работы</h2>
+  <p class="sub rv">Посмотрите фрагмент курса и оцените подачу, структуру и интерактивность.</p>
+  <div class="cards rv">
+    <a class="card t1" href="onboarding/"><small>Демо · 17 слайдов</small><strong>Фрагмент реального курса</strong></a>
+  </div>
+  <div class="bf rv">
+    <div class="was"><b>Было</b>4.2. Работник обязан незамедлительно информировать непосредственного руководителя о случаях, когда ему становятся известны сведения, составляющие конфиденциальную информацию, находящиеся в свободном доступе в помещениях организации, а также принимать меры по их защите в соответствии с положениями настоящего регламента и иными локальными нормативными актами. Несоблюдение требований п. 4.2 влечёт ответственность в установленном порядке.</div>
+    <div class="now" id="quiz"><b>Стало</b><h3>Коллега оставил на столе открытый договор клиента. Что делаете?</h3>
+      <button data-r="0">Фотографирую, чтобы показать руководителю</button>
+      <button data-r="1">Убираю документ в закрытый шкаф и сообщаю коллеге</button>
+      <button data-r="0">Оставляю как есть, это не моё дело</button>
+      <p class="fb" id="fb"></p></div>
+  </div>
+  <p class="note rv">Демонстрационный пример: один и тот же материал до и после работы методолога.</p>
+</div></section>
+
+<section class="sec" id="process"><div class="w">
+  <span class="section-kicker rv">Процесс</span><h2 class="rv">Как мы работаем</h2>
+  <ol class="steps rv" id="steps">
+    <li data-n="01"><b>Обсуждаем задачу</b><span>Цели, аудитория, формат обучения и исходные материалы.</span></li>
+    <li data-n="02"><b>Проектируем</b><span>Сценарий, структура и механики обучения.</span></li>
+    <li data-n="03"><b>Разрабатываем</b><span>Сборка в iSpring, тесты и интерактивы.</span></li>
+    <li data-n="04"><b>Передаём результат</b><span>Проверенный курс в нужном формате: HTML5 или SCORM.</span></li>
+  </ol>
+</div></section>
+
+<section class="sec" id="about" style="background:var(--paper)"><div class="w about">
+  <div class="rv">
+    <h2>Обо мне</h2>
+    <p>Я Дарья Кузнецова, разработчик электронных курсов и методолог. Соединяю методологию, визуальный дизайн и современные инструменты, чтобы обучение было понятным, полезным и вовлекало в процесс.</p>
+    <p>До этого учила SMM в Skillbox и 6 лет вела собственный бренд на Wildberries: сама создавала карточки товаров и визуалы. Оттуда у меня привычка подавать информацию коротко и наглядно.</p>
+    <p>Работаю удалённо и по задачам: сроки и этапы согласуем сразу.</p>
+    <div class="tags"><span>iSpring Suite</span><span>Adobe Illustrator</span><span>Adobe Photoshop</span><span>Нейросети</span><span>Видео и монтаж</span><span>Вёрстка</span></div>
+  </div>
+  <div class="rv">
+    <img class="ph" src="avatar-editorial.webp" alt="Дарья Кузнецова" width="280" height="280" loading="lazy">
+    <div class="edu"><a href="certificate.pdf"><img src="certificate-preview.webp" alt="Сертификат Академии iSpring" loading="lazy"></a>
+      <div><p><b>Академия iSpring</b><br>«Разработчик электронных курсов»</p><p>89 часов · 17 заданий · 2026</p><a href="certificate.pdf">Открыть сертификат ↗</a></div></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w fmt">
+  <div class="a rv"><h3>Форматы сотрудничества</h3><ul><li>Курс под ключ</li><li>Сценарий и тесты</li><li>Доработка готового курса</li><li>Аудит курса и рекомендации</li></ul></div>
+  <div class="b rv"><h3>Мини-разбор курса</h3><p>Пришлите ссылку или файл: назову три точки роста, где курс можно упростить и сделать интереснее.</p><a class="btn" href="https://t.me/daria_kuznetsova2018">Прислать курс</a></div>
+</div></section>
+
+<section class="sec" id="faq" style="padding-top:0"><div class="w">
+  <span class="section-kicker rv">FAQ</span><h2 class="rv">Частые вопросы</h2>
+  <details><summary>С чего начать?</summary><p>Напишите мне в Telegram: коротко расскажите, для кого курс и какие материалы уже есть. Я отвечу, как лучше построить работу.</p></details>
+  <details><summary>В каком формате вы передаёте курс?</summary><p>В HTML5 или SCORM, смотря что поддерживает ваша система обучения. Если системы нет, подскажу, как опубликовать курс по ссылке.</p></details>
+  <details><summary>Можно доработать курс, который уже есть?</summary><p>Да. Пришлите файл или ссылку, я посмотрю и предложу, что упростить и где добавить интерактивность.</p></details>
+  <details><summary>Какие сроки и как обсуждаем условия?</summary><p>Сроки зависят от объёма и количества согласований. Стоимость и этапы называю после знакомства с материалами.</p></details>
+</div></section>
+
+<section class="end"><div class="w rv">
+  <h2>Расскажите про ваш курс</h2>
+  <p>Напишите, какие материалы у вас есть и для кого курс. Обсудим задачу и следующий шаг.</p>
+  <a class="btn" href="https://t.me/daria_kuznetsova2018">Написать в Telegram</a>
+</div></section>
+</main>
+<footer><div class="w">© 2026 Дарья Кузнецова · Разработка электронных курсов · iSpring</div></footer>
+
+<script>
+(function(){
+  var reveal = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveal.forEach(function(el){observer.observe(el);});
+  } else {
+    reveal.forEach(function(el){el.classList.add('in');});
+  }
+
+  var feedback = document.getElementById('fb');
+  document.querySelectorAll('#quiz button').forEach(function(button){
+    button.addEventListener('click', function(){
+      document.querySelectorAll('#quiz button').forEach(function(item){item.className='';});
+      var correct = button.dataset.r === '1';
+      button.className = correct ? 'ok' : 'no';
+      feedback.style.color = correct ? '#1f7a3a' : '#c0392b';
+      feedback.textContent = correct
+        ? 'Верно: документ с данными клиента нельзя оставлять на виду.'
+        : 'Не совсем: документ нужно убрать, а не фотографировать или игнорировать.';
+    });
+  });
+
+  var video = document.getElementById('v');
+  if(video){
+    var mobile = window.matchMedia('(max-width:700px)').matches;
+    video.src = mobile ? 'hero-sm.mp4' : 'hero.mp4';
+    video.muted = true;
+    video.playsInline = true;
+    var playPromise = video.play();
+    if(playPromise && playPromise.catch){
+      playPromise.catch(function(){
+        video.setAttribute('controls','controls');
+      });
+    }
+  }
+})();
+</script>
+</body>
+</html>
